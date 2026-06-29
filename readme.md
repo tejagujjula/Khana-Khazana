@@ -182,7 +182,7 @@ npm run dev
 
 **Teja Reddy Gujjula**
 
-- LinkedIn: https://linkedin.com/in/your-profile
+- LinkedIn: https://www.linkedin.com/in/teja-reddy-g/
 - GitHub: https://github.com/tejagujjula
 
 ---
