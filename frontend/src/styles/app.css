@@ -1,0 +1,365 @@
+:root {
+  --accent: #f59e0b;
+}
+
+/* 1. GLOBAL BACKGROUND */
+body {
+  background: linear-gradient(
+      rgba(0,0,0,0.75),
+      rgba(0,0,0,0.85)
+    ),
+    url("/src/assets/hero-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #f8fafc;
+  font-family: system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* 2. NAVBAR REDESIGN */
+.navbar, .app-navbar {
+  background: rgba(0,0,0,0.6) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+  box-shadow: none !important;
+}
+
+.navbar .nav-link, .app-navbar .nav-link {
+  color: white !important;
+  transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover, .app-navbar .nav-link:hover {
+  color: var(--accent) !important;
+}
+
+.navbar .nav-link.active, .app-navbar .nav-link.active {
+  color: var(--accent) !important;
+  background: rgba(245, 158, 11, 0.1);
+  border-radius: 8px;
+}
+
+/* 3. GLASS CARD DESIGN */
+.card, .section-card {
+  background: rgba(0,0,0,0.6) !important;
+  backdrop-filter: blur(12px);
+  border-radius: 16px !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5) !important;
+  color: white !important;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+/* 4. INPUT + DROPDOWN FIX */
+.form-control, .form-select, input, select, textarea.form-control, textarea {
+  background: rgba(255,255,255,0.08) !important;
+  border: 1px solid rgba(255,255,255,0.2) !important;
+  color: white !important;
+  height: 50px;
+  border-radius: 10px !important;
+  padding: 10px 15px;
+}
+
+textarea.form-control, textarea {
+  height: auto;
+  min-height: 100px;
+}
+
+.form-control::placeholder, input::placeholder, textarea::placeholder {
+  color: #cbd5f5 !important;
+}
+
+.form-control:focus, .form-select:focus, input:focus, select:focus, textarea:focus {
+  border-color: #f59e0b !important;
+  box-shadow: 0 0 0 2px rgba(245,158,11,0.4) !important;
+  background: rgba(255,255,255,0.12) !important;
+  outline: none;
+}
+
+/* Calendar and Clock Icons */
+input[type="time"]::-webkit-calendar-picker-indicator,
+input[type="date"]::-webkit-calendar-picker-indicator {
+  transform: scale(1.4);
+  filter: invert(1);
+  cursor: pointer;
+}
+
+/* 5. SEARCH BAR */
+.search-bar {
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  border-radius: 14px;
+  display: flex;
+  gap: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  margin-top: 30px;
+}
+
+.search-bar input {
+  height: 48px !important;
+  border-radius: 8px !important;
+  border: none !important;
+  flex: 1;
+}
+
+/* 6. BUTTONS */
+.btn {
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  min-height: 50px;
+}
+
+.btn-sm {
+  min-height: 38px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.btn-primary, .btn-success, .btn-hero {
+  background: #f59e0b !important;
+  border: none !important;
+  border-radius: 10px !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.btn-primary:hover, .btn-success:hover, .btn-hero:hover {
+  background: #d97706 !important;
+}
+
+.btn-outline-light, .btn-outline-secondary {
+  border: 1px solid rgba(255,255,255,0.2) !important;
+  color: white !important;
+  background: transparent !important;
+}
+
+.btn-outline-light:hover, .btn-outline-secondary:hover {
+  background: rgba(255,255,255,0.1) !important;
+}
+
+/* 7. TEXT STYLING */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  margin-bottom: 16px;
+}
+
+p, span, small {
+  color: #e2e8f0;
+}
+
+label, .form-label {
+  color: #ffffff !important;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.text-muted {
+  color: #cbd5f5 !important;
+}
+
+.highlight-text {
+  color: #f59e0b !important;
+}
+
+/* 8. RESTAURANT CARDS */
+.restaurant-card-wrapper {
+  background: rgba(0,0,0,0.6) !important;
+  backdrop-filter: blur(12px);
+  border-radius: 16px !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  padding: 0 !important;
+}
+
+.restaurant-card-wrapper:hover {
+  transform: scale(1.03);
+}
+
+.restaurant-card-wrapper img {
+  height: 180px !important;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0 !important;
+  width: 100%;
+}
+
+.restaurant-card-wrapper .card-body {
+  padding: 16px;
+}
+
+.restaurant-card-selected {
+  border: 2px solid #f59e0b !important;
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.4) !important;
+}
+
+/* 9. HERO SECTION */
+.hero-section {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  background: transparent !important; /* Body handles the background */
+}
+
+.hero-content {
+  color: white;
+  max-width: 600px;
+}
+
+/* Navbar Logo */
+.app-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+.app-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Tables */
+.table {
+  color: white !important;
+  --bs-table-bg: transparent;
+  --bs-table-color: white;
+  --bs-table-striped-color: white;
+  --bs-table-hover-color: white;
+  --bs-table-border-color: rgba(255,255,255,0.1);
+}
+
+.table thead, .table thead th {
+  background: rgba(0,0,0,0.8) !important;
+  color: #f59e0b !important;
+  border-bottom: 2px solid rgba(255,255,255,0.2) !important;
+}
+
+.table tbody td {
+  background: transparent !important;
+  color: white !important;
+  border-bottom: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+/* Layout overrides */
+section {
+  margin-bottom: 48px;
+}
+
+/* API VALUE SENT BOX */
+.api-box {
+  background: rgba(245,158,11,0.1);
+  border: 1px solid rgba(245,158,11,0.3);
+  color: #f59e0b;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+  .search-bar {
+    flex-direction: column;
+    padding: 15px;
+  }
+  
+  .hero-content {
+    text-align: center;
+    margin: 0 auto;
+  }
+  
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .app-logo {
+    height: 32px;
+  }
+}
+
+/* =========================================
+   Auth Pages
+========================================= */
+
+.page-auth {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+      rgba(0,0,0,0.8),
+      rgba(0,0,0,0.9)
+    ),
+    url("../assets/hero-bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  color: white;
+}
+
+.auth-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  color: white !important;
+}
+
+.auth-subtext {
+  text-align: center;
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  background: #f59e0b !important;
+  color: white !important;
+  border: none;
+  transition: background 0.2s;
+}
+
+.auth-btn:hover {
+  background: #d97706 !important;
+}
+
+.auth-link {
+  color: #f59e0b;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+/* Global Gold Enforcement */
+.text-success {
+  color: #f59e0b !important;
+}
+
+.bg-success {
+  background: #f59e0b !important;
+}
